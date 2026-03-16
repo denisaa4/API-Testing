@@ -1,0 +1,19 @@
+{
+    "carUuid": "1d52270d-cae0-4221-aa93-745dde20f40e",
+    "registrationNumber": "BV07QWE",
+    "vin": "BZHSBSJSN",
+    "brandId": 1028,
+    "model": "X",
+    "categoryId": 5,
+    "fuelTypeId": 1,
+    "year": 2020,
+    "power": 576,
+    "seats": 5,
+    "maxWeight": 2458,
+    "ownerCnp": "1900101123456",
+    "ownerFirstName": "Test",
+    "ownerLastName": "User",
+    "ownerCountyId": 1,
+    "insurancePeriod": 12,
+    "startDate": "2026-02-01"
+}

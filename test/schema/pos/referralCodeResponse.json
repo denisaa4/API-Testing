@@ -1,0 +1,16 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+        "error": { "type": "boolean" },
+        "errorMsg": { "type": ["string", "null"] },
+        "errorScreen": { "type": ["object", "null"] },
+        "data": {
+            "type": ["object", "null"],
+            "properties": {
+                "code": { "type": ["string", "null"] }
+            }
+        }
+    },
+    "required": ["error"]
+}

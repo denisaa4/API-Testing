@@ -1,0 +1,21 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+        "error": { "type": "boolean" },
+        "errorMsg": { "type": ["string", "null"] },
+        "errorScreen": { "type": ["object", "null"] },
+        "data": {
+            "type": ["object", "null"],
+            "properties": {
+                "counties": { "type": ["array", "null"] },
+                "fuelTypes": { "type": ["array", "null"] },
+                "vehicleCategories": { "type": ["array", "null"] },
+                "insuranceTypes": { "type": ["array", "null"] },
+                "documentTypes": { "type": ["array", "null"] },
+                "registrationTypes": { "type": ["array", "null"] }
+            }
+        }
+    },
+    "required": ["error"]
+}

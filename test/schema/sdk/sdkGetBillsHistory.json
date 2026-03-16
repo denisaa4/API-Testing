@@ -1,0 +1,132 @@
+{
+  "type": "object",
+  "properties": {
+    "error": {
+      "type": "boolean"
+    },
+    "errorMsg": {
+      "type": "null"
+    },
+    "errorScreen": {
+      "type": "null"
+    },
+    "data": {
+      "type": "array",
+      "items": [
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "integer"
+            },
+            "amount": {
+              "type": "number"
+            },
+            "paidAmount": {
+              "type": "number"
+            },
+            "status": {
+              "type": "string"
+            },
+            "error": {
+              "type": "string"
+            },
+            "errorCode": {
+              "type": "string"
+            },
+            "cardId": {
+              "type": "null"
+            },
+            "points": {
+              "type": "integer"
+            },
+            "paymentTimestamp": {
+              "type": "integer"
+            },
+            "paymentEntityType": {
+              "type": "string"
+            },
+            "payableEntityId": {
+              "type": "null"
+            },
+            "autoPayment": {
+              "type": "boolean"
+            },
+            "invoice": {
+              "type": "object",
+              "properties": {
+                "invoiceId": {
+                  "type": "null"
+                },
+                "locationId": {
+                  "type": "integer"
+                },
+                "providerUri": {
+                  "type": "string"
+                },
+                "providerImgUrl": {
+                  "type": "string"
+                },
+                "locationIcon": {
+                  "type": "integer"
+                },
+                "locationAlias": {
+                  "type": "string"
+                },
+                "isScannedAccount": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "invoiceId",
+                "locationId",
+                "providerUri",
+                "providerImgUrl",
+                "locationIcon",
+                "locationAlias",
+                "isScannedAccount"
+              ]
+            },
+            "subscription": {
+              "type": "null"
+            },
+            "bankResponse": {
+              "type": "null"
+            },
+            "hasPdf": {
+              "type": "boolean"
+            },
+            "paidPago": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "id",
+            "amount",
+            "paidAmount",
+            "status",
+            "error",
+            "errorCode",
+            "cardId",
+            "points",
+            "paymentTimestamp",
+            "paymentEntityType",
+            "payableEntityId",
+            "autoPayment",
+            "invoice",
+            "subscription",
+            "bankResponse",
+            "hasPdf",
+            "paidPago"
+          ]
+        }
+      ]
+    }
+  },
+  "required": [
+    "error",
+    "errorMsg",
+    "errorScreen",
+    "data"
+  ]
+}

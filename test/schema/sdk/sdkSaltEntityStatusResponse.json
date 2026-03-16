@@ -1,0 +1,42 @@
+{
+    "type": "object",
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": ["string", "null"]
+        },
+        "errorScreen": {
+            "type": ["string", "null"]
+        },
+        "data": {
+            "type": "object",
+            "properties": {
+                "entityId": {
+                    "type": "string"
+                },
+                "entityType": {
+                    "type": "string"
+                },
+                "status": {
+                    "type": "string"
+                },
+                "statusCode": {
+                    "type": "integer"
+                },
+                "lastUpdated": {
+                    "type": "string"
+                },
+                "saltReference": {
+                    "type": "string"
+                },
+                "message": {
+                    "type": "string"
+                }
+            },
+            "required": ["entityId", "entityType", "status", "statusCode", "lastUpdated"]
+        }
+    },
+    "required": ["error", "data"]
+}

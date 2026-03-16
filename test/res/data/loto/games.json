@@ -1,0 +1,14 @@
+{
+  "games": [
+    {
+      "id": "loto-6-49",
+      "name": "Loto 6/49",
+      "description": "The classic 6/49 lottery game."
+    },
+    {
+      "id": "loto-5-40",
+      "name": "Loto 5/40",
+      "description": "A 5/40 lottery game with different odds."
+    }
+  ]
+}

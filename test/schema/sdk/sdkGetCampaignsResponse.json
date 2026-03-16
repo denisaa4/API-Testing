@@ -1,0 +1,107 @@
+{
+    "type": "object",
+    "required": [
+        "data",
+        "error",
+        "errorMsg",
+        "errorScreen"
+    ],
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": ["string", "null"]
+        },
+        "errorScreen": {
+            "type": ["string", "null"]
+        },
+        "data": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "required": [
+                    "campaignId",
+                    "campaignName",
+                    "active"
+                ],
+                "properties": {
+                    "campaignId": {
+                        "type": "number"
+                    },
+                    "campaignName": {
+                        "type": "string"
+                    },
+                    "active": {
+                        "type": "boolean"
+                    },
+                    "campaignStart": {
+                        "type": "string"
+                    },
+                    "campaignEnd": {
+                        "type": "string"
+                    },
+                    "premiumMonthlyDiscount": {
+                        "type": "number"
+                    },
+                    "premiumYarlyDiscount": {
+                        "type": "number"
+                    },
+                    "limitlessMonthlyDiscount": {
+                        "type": "number"
+                    },
+                    "limitlessYearlyDiscount": {
+                        "type": "number"
+                    },
+                    "premiumMonthlyPrice": {
+                        "type": "number"
+                    },
+                    "premiumYarlyPrice": {
+                        "type": "number"
+                    },
+                    "limitlessMonthlyPrice": {
+                        "type": "number"
+                    },
+                    "limitlessYearlyPrice": {
+                        "type": "number"
+                    },
+                    "applicabilityMonths": {
+                        "type": "number"
+                    },
+                    "popupShowTimes": {
+                        "type": "number"
+                    },
+                    "displayAtShowTimes": {
+                        "type": "number"
+                    },
+                    "campaignAvailability": {
+                        "type": "number"
+                    },
+                    "screen": {
+                        "type": ["object", "null"],
+                        "properties": {
+                            "message": {
+                                "type": ["string", "null"]
+                            },
+                            "title": {
+                                "type": ["string", "null"]
+                            },
+                            "subtitle": {
+                                "type": ["string", "null"]
+                            },
+                            "logoUrl": {
+                                "type": ["string", "null"]
+                            }
+                        }
+                    },
+                    "selectSubscription": {
+                        "type": "boolean"
+                    },
+                    "forceSubscription": {
+                        "type": "boolean"
+                    }
+                }
+            }
+        }
+    }
+}

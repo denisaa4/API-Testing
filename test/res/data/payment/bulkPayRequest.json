@@ -1,0 +1,15 @@
+{
+    "cardId": "placeholder-card-id",
+    "payments": [
+        {
+            "entityId": "placeholder-entity-id-1",
+            "amount": 10.00,
+            "currency": "RON"
+        },
+        {
+            "entityId": "placeholder-entity-id-2",
+            "amount": 15.00,
+            "currency": "RON"
+        }
+    ]
+}

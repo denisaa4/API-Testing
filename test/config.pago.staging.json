@@ -1,0 +1,7 @@
+{
+  "HOST": "https://stage.pago.cloud",
+  "APP_USER": "pago-mobile-app",
+  "PASSWORD": "pago-mobile-app-secret",
+  "APPID": "56c77f37-6575-4d03-ae2e-20deb7785caf",
+  "AUTH_TYPE": "pago"
+}

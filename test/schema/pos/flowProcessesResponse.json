@@ -1,0 +1,25 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+        "error": { "type": "boolean" },
+        "errorMsg": { "type": ["string", "null"] },
+        "errorScreen": { "type": ["object", "null"] },
+        "data": {
+            "type": ["array", "null"],
+            "items": {
+                "type": "object",
+                "properties": {
+                    "flowProcessId": { "type": ["integer", "null"] },
+                    "params": { "type": ["object", "null"] },
+                    "flowDefinitionId": { "type": ["integer", "null"] },
+                    "providerId": { "type": ["integer", "null"] },
+                    "nextStep": { "type": ["integer", "null"] },
+                    "active": { "type": ["boolean", "null"] },
+                    "username": { "type": ["string", "null"] }
+                }
+            }
+        }
+    },
+    "required": ["error"]
+}

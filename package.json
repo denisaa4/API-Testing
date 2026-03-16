@@ -1,0 +1,66 @@
+{
+  "name": "restapitests",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "deploy:pago:staging": "node ./test/src/main.js --env=pago.staging --deploy-only",
+    "deploy:pago:prelive": "node ./test/src/main.js --env=pago.prelive --deploy-only",
+    "deploy:sdk:staging_salt": "node ./test/src/main.js --env=sdk.staging_salt --deploy-only",
+    "deploy:sdk:prelive_salt": "node ./test/src/main.js --env=sdk.prelive_salt --deploy-only",
+    "test:bills": "node ./test/src/main.js --group=bills",
+    "test:bills:staging_salt": "npm run deploy:sdk:staging_salt && node ./test/src/main.js --group=bills",
+    "test:bills:prelive_salt": "npm run deploy:sdk:prelive_salt && node ./test/src/main.js --group=bills",
+    "test:rca": "node ./test/src/main.js --group=rca",
+    "test:rca:staging_salt": "npm run deploy:sdk:staging_salt && node ./test/src/main.js --group=rca",
+    "test:rca:prelive_salt": "npm run deploy:sdk:prelive_salt && node ./test/src/main.js --group=rca",
+    "test:pago": "node ./test/src/main.js --group=pago",
+    "test:pago:staging": "npm run deploy:pago:staging && node ./test/src/main.js --group=pago",
+    "test:pago:prelive": "npm run deploy:pago:prelive && node ./test/src/main.js --group=pago",
+    "test:ipay": "node ./test/src/main.js --group=ipay",
+    "test:ipay:staging": "npm run deploy:pago:staging && node ./test/src/main.js --group=ipay",
+    "test:ipay:prelive": "npm run deploy:pago:prelive && node ./test/src/main.js --group=ipay",
+    "test:loto": "node ./test/src/main.js --group=loto",
+    "test:loto:staging": "npm run deploy:pago:staging && node ./test/src/main.js --group=loto",
+    "test:loto:prelive": "npm run deploy:pago:prelive && node ./test/src/main.js --group=loto",
+    "test:loto:internal": "node ./test/src/main.js --group=loto-internal",
+    "test:loto:all": "node ./test/src/main.js --group=loto-all",
+    "test:esim": "node ./test/src/main.js --group=esim",
+    "test:esim:staging": "npm run deploy:pago:staging && node ./test/src/main.js --group=esim",
+    "test:esim:prelive": "npm run deploy:pago:prelive && node ./test/src/main.js --group=esim",
+    "test:esim:staging_salt": "npm run deploy:sdk:staging_salt && node ./test/src/main.js --group=esim",
+    "test:esim:prelive_salt": "npm run deploy:sdk:prelive_salt && node ./test/src/main.js --group=esim",
+    "test:freemium": "node ./test/src/main.js --group=freemium",
+    "test:freemium:staging": "npm run deploy:pago:staging && node ./test/src/main.js --group=freemium",
+    "test:freemium:prelive": "npm run deploy:pago:prelive && node ./test/src/main.js --group=freemium",
+    "test:freemium:staging_salt": "npm run deploy:sdk:staging_salt && node ./test/src/main.js --group=freemium",
+    "test:freemium:prelive_salt": "npm run deploy:sdk:prelive_salt && node ./test/src/main.js --group=freemium",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "chai": "^5.3.3",
+    "mocha": "^11.7.4",
+    "mochawesome": "^7.1.3",
+    "puppeteer": "^24.24.0"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7"
+  },
+  "directories": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PagoApp/core-api-tests.git"
+  },
+  "bugs": {
+    "url": "https://github.com/PagoApp/core-api-tests/issues"
+  },
+  "homepage": "https://github.com/PagoApp/core-api-tests#readme"
+}

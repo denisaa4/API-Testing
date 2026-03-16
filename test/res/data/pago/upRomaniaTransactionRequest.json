@@ -1,0 +1,7 @@
+{
+    "entityId": "placeholder-entity-id",
+    "amount": 10.00,
+    "currency": "RON",
+    "cardId": "placeholder-card-id",
+    "description": "Test upromania transaction"
+}

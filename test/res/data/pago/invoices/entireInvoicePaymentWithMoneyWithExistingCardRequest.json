@@ -1,0 +1,11 @@
+{
+    "info": "plata totala cu bani",
+    "entityType": "invoice",
+    "cardId": 344737,
+    "payableEntities": [
+        {
+            "id": 130046549044
+        }
+    ],
+    "deviceFingerprint": null
+}

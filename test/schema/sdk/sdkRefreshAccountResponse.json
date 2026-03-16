@@ -1,0 +1,30 @@
+{
+    "type": "object",
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": ["string", "null"]
+        },
+        "data": {
+            "type": "object",
+            "properties": {
+                "accountId": {
+                    "type": "string"
+                },
+                "status": {
+                    "type": "string"
+                },
+                "refreshedAt": {
+                    "type": "string"
+                },
+                "billsUpdated": {
+                    "type": "number"
+                }
+            },
+            "required": ["accountId", "status", "refreshedAt", "billsUpdated"]
+        }
+    },
+    "required": ["error", "errorMsg", "data"]
+}

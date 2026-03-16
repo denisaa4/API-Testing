@@ -1,0 +1,9 @@
+{
+    "entityType": "invoice",
+    "payableEntities": [
+        {
+            "id": 130046543998,
+            "amount": 100.00
+        }
+    ]
+}

@@ -1,0 +1,168 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "required": [
+        "error"
+    ],
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": ["string", "null"]
+        },
+        "errorScreen": {
+            "type": ["object", "null"]
+        },
+        "data": {
+            "type": ["object", "null"],
+            "required": [],
+            "properties": {
+                "invoice": {
+                    "type": "object",
+                    "required": [
+                        "amount",
+                        "amountDue",
+                        "dueDate",
+                        "hasPDF",
+                        "id",
+                        "issueDate",
+                        "ref",
+                        "status"
+                    ],
+                    "properties": {
+                        "id": {
+                            "type": "integer"
+                        },
+                        "ref": {
+                            "type": "string"
+                        },
+                        "amountDue": {
+                            "type": "number"
+                        },
+                        "amount": {
+                            "type": "number"
+                        },
+                        "hasPDF": {
+                            "type": "boolean"
+                        },
+                        "issueDate": {
+                            "type": "string"
+                        },
+                        "dueDate": {
+                            "type": "string"
+                        },
+                        "status": {
+                            "type": ["string", "null"]
+                        }
+                    }
+                },
+                "account": {
+                    "type": "object",
+                    "required": [
+                        "id",
+                        "locations",
+                        "scanned",
+                        "uri",
+                        "username"
+                    ],
+                    "properties": {
+                        "id": {
+                            "type": "integer"
+                        },
+                        "username": {
+                            "type": "string"
+                        },
+                        "uri": {
+                            "type": "string"
+                        },
+                        "scanned": {
+                            "type": "boolean"
+                        },
+                        "locations": {
+                            "type": "array",
+                            "items": {
+                                "type": "object",
+                                "required": [
+                                    "alias",
+                                    "details",
+                                    "hidden",
+                                    "id",
+                                    "identifier",
+                                    "invoices",
+                                    "locationIcon",
+                                    "service"
+                                ],
+                                "properties": {
+                                    "id": {
+                                        "type": "integer"
+                                    },
+                                    "service": {
+                                        "type": "string"
+                                    },
+                                    "details": {
+                                        "type": "string"
+                                    },
+                                    "identifier": {
+                                        "type": "string"
+                                    },
+                                    "hidden": {
+                                        "type": "boolean"
+                                    },
+                                    "alias": {
+                                        "type": ["string", "null"]
+                                    },
+                                    "locationIcon": {
+                                        "type": ["string", "integer", "object", "null"]
+                                    },
+                                    "invoices": {
+                                        "type": "array",
+                                        "items": {
+                                            "type": "object",
+                                            "required": [
+                                                "amount",
+                                                "amountDue",
+                                                "dueDate",
+                                                "hasPDF",
+                                                "id",
+                                                "issueDate",
+                                                "ref",
+                                                "status"
+                                            ],
+                                            "properties": {
+                                                "id": {
+                                                    "type": "integer"
+                                                },
+                                                "ref": {
+                                                    "type": "string"
+                                                },
+                                                "amountDue": {
+                                                    "type": "number"
+                                                },
+                                                "amount": {
+                                                    "type": "number"
+                                                },
+                                                "hasPDF": {
+                                                    "type": "boolean"
+                                                },
+                                                "issueDate": {
+                                                    "type": "string"
+                                                },
+                                                "dueDate": {
+                                                    "type": "string"
+                                                },
+                                                "status": {
+                                                    "type": ["string", "null"]
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

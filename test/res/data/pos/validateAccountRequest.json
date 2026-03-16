@@ -1,0 +1,9 @@
+{
+    "id": 123,
+    "username": "user@provider.com",
+    "password": "password123",
+    "isRetryNeeded": false,
+    "uri": "enel",
+    "smsCode": null,
+    "loginInfo": null
+}

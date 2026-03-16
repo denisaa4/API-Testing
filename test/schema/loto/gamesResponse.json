@@ -1,0 +1,98 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GamesResponseDTO",
+  "type": "object",
+  "properties": {
+    "games": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "gameId": {
+            "type": "number"
+          },
+          "name": {
+            "type": "string"
+          },
+          "logoUrl": {
+            "type": "string"
+          },
+          "reportValue": {
+            "type": "number"
+          },
+          "nextPlay": {
+            "type": "string"
+          },
+          "lastTicketPlayTime": {
+            "type": ["string", "null"]
+          },
+          "activeGameSessionId": {
+            "type": "number"
+          },
+          "sortOrder": {
+            "type": "number"
+          },
+          "availableCombinations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "combinationTypeId": {
+                  "type": "number"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "gameId": {
+                  "type": "number"
+                },
+                "parentGameId": {
+                  "type": "number"
+                },
+                "minNoPerTicket": {
+                  "type": "number"
+                },
+                "maxNoPerTicket": {
+                  "type": "number"
+                },
+                "basePrice": {
+                  "type": "number"
+                },
+                "combinationPools": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "startNumber": {
+                        "type": "number"
+                      },
+                      "endNumber": {
+                        "type": "number"
+                      },
+                      "minPlayNumbers": {
+                        "type": "number"
+                      },
+                      "maxPlayNumbers": {
+                        "type": "number"
+                      }
+                    },
+                    "required": ["startNumber", "endNumber", "minPlayNumbers", "maxPlayNumbers"]
+                  }
+                }
+              },
+              "required": ["combinationTypeId", "name", "gameId"]
+            }
+          }
+        },
+        "required": ["gameId", "name", "activeGameSessionId", "availableCombinations"]
+      }
+    },
+    "totalReports": {
+      "type": "number"
+    },
+    "nextPlayTime": {
+      "type": "string"
+    }
+  },
+  "required": ["games", "totalReports", "nextPlayTime"]
+}

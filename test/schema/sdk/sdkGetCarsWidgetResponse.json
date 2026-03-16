@@ -1,0 +1,31 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+        "error": { "type": "boolean" },
+        "errorMsg": { "type": ["string", "null"] },
+        "errorScreen": { "type": ["object", "null"] },
+        "data": {
+            "type": "object",
+            "properties": {
+                "totalCars": { "type": "integer" },
+                "expiringRca": { "type": "integer" },
+                "expiringItp": { "type": "integer" },
+                "expiringVignette": { "type": "integer" },
+                "cars": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "uuid": { "type": "string" },
+                            "licensePlate": { "type": "string" },
+                            "nextExpiry": { "type": ["string", "null"] },
+                            "expiryType": { "type": ["string", "null"] }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "required": ["error", "data"]
+}

@@ -1,0 +1,45 @@
+{
+    "type": "object",
+    "required": [
+        "error"
+    ],
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": ["string", "null"]
+        },
+        "errorScreen": {
+            "type": ["string", "null"]
+        },
+        "data": {
+            "type": ["object", "null"],
+            "properties": {
+                "features": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "key": {
+                                "type": "string"
+                            },
+                            "values": {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            }
+                        }
+                    }
+                },
+                "showUsage": {
+                    "type": "boolean"
+                },
+                "recommendedSubscriptionId": {
+                    "type": ["number", "null"]
+                }
+            }
+        }
+    }
+}

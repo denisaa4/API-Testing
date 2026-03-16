@@ -1,0 +1,34 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+        "error": { "type": "boolean" },
+        "errorMsg": { "type": ["string", "null"] },
+        "errorScreen": { "type": ["object", "null"] },
+        "data": {
+            "type": ["object", "null"],
+            "properties": {
+                "totalAccounts": { "type": ["integer", "null"] },
+                "activeAccounts": { "type": ["integer", "null"] },
+                "pendingAccounts": { "type": ["integer", "null"] },
+                "failedAccounts": { "type": ["integer", "null"] },
+                "totalLocations": { "type": ["integer", "null"] },
+                "totalInvoices": { "type": ["integer", "null"] },
+                "unpaidInvoices": { "type": ["integer", "null"] },
+                "unpaidAmount": { "type": ["number", "null"] },
+                "providers": {
+                    "type": ["array", "null"],
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "providerId": { "type": ["string", "null"] },
+                            "providerName": { "type": ["string", "null"] },
+                            "accountCount": { "type": ["integer", "null"] }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "required": ["error"]
+}

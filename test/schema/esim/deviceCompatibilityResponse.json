@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DeviceCompatibilityResponse",
+  "type": "object",
+  "properties": {
+    "isCompatible": {
+      "type": "boolean"
+    },
+    "model": {
+      "type": "string"
+    }
+  },
+  "required": ["isCompatible"]
+}

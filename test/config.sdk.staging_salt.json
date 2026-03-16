@@ -1,0 +1,7 @@
+{
+  "HOST": "https://stage.pago.cloud",
+  "APP_USER": "PagoAuthAccessStageKey",
+  "PASSWORD": "kWfpQ4TEGQUCB7hBQbh4",
+  "APPID": "56c77f37-6575-4d03-ae2e-20deb7785caf",
+  "AUTH_TYPE": "sdk"
+}

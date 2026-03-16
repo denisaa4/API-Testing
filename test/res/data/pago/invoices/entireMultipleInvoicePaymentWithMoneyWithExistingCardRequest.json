@@ -1,0 +1,14 @@
+{
+    "info": "plata totala facturi multiple cu bani si card existent",
+    "entityType": "invoice",
+    "cardId": 344737,
+    "payableEntities": [
+        {
+            "id": 130046549044
+        },
+         {
+            "id": 130046549044
+        }
+    ],
+    "deviceFingerprint": null
+}

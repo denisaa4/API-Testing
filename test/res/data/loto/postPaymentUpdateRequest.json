@@ -1,0 +1,15 @@
+{
+  "principal": "chitu.mihaigeorge@gmail.com",
+  "posUserId": 5835,
+  "transactions": [
+    {
+      "id": 24940599,
+      "payableEntityId": 124,
+      "status": "finalized",
+      "posUser": {
+        "id": 5835
+      },
+      "partnerId": 1
+    }
+  ]
+}

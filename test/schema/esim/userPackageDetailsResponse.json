@@ -1,0 +1,94 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "UserPackageDetailsResponse",
+  "type": "object",
+  "properties": {
+    "userPackageId": { "type": "integer" },
+    "package": {
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "price": { "type": "number" },
+        "validity": { "type": "integer" },
+        "rechargeability": { "type": "boolean" },
+        "unlimited": { "type": "boolean" },
+        "fairUsagePolicy": { "type": ["string", "null"] },
+        "logoUrl": { "type": "string" },
+        "packageName": { "type": "string" },
+        "coverage": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "code": { "type": "string" },
+            "logoUrl": { "type": "string" }
+          }
+        },
+        "countries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "countryId": { "type": "integer" },
+              "name": { "type": "string" },
+              "code": { "type": "string" },
+              "logoUrl": { "type": "string" },
+              "networks": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": { "type": "string" },
+                    "types": {
+                      "type": "array",
+                      "items": { "type": "string" }
+                    }
+                  }
+                }
+              }
+            },
+            "required": ["countryId", "name"]
+          }
+        }
+      }
+    },
+    "price": { "type": "number" },
+    "userPackageStatus": {
+      "type": "string",
+      "enum": ["NOT_PAID", "NOT_ACTIVE", "ACTIVE", "FINALIZED", "UNKNOWN", "EXPIRED", "ORDER_FAILED"]
+    },
+    "contract": { "type": "string" },
+    "usedData": { "type": "string" },
+    "compatible": { "type": "boolean" },
+    "installationGuide": {
+      "type": ["object", "null"],
+      "properties": {
+        "installationViaQrCode": {
+          "type": "object",
+          "properties": {
+            "steps": { "type": "object" },
+            "qrCodeData": { "type": "string" },
+            "qrCodeUrl": { "type": "string" },
+            "directAppleInstallationUrl": { "type": ["string", "null"] }
+          }
+        },
+        "installationManual": {
+          "type": "object",
+          "properties": {
+            "steps": { "type": "object" },
+            "smdp": { "type": "string" },
+            "activationCode": { "type": "string" }
+          }
+        }
+      }
+    },
+    "createdAt": {},
+    "activatedAt": {},
+    "expiredAt": {},
+    "installWindowPeriod": { "type": "integer" },
+    "remainingData": { "type": "integer" },
+    "unlimited": { "type": "boolean" },
+    "fairUsagePolicy": { "type": ["string", "null"] }
+  },
+  "required": ["userPackageId"]
+}

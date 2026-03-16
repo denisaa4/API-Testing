@@ -1,0 +1,46 @@
+{
+    "type": "object",
+    "required": [
+        "data",
+        "error",
+        "errorMsg",
+        "errorScreen"
+    ],
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": "null"
+        },
+        "errorScreen": {
+            "type": "null"
+        },
+        "data": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer"
+                    },
+                    "order": {
+                        "type": "integer"
+                    },
+                    "providerTypeLogo": {
+                        "type": "string"
+                    },
+                    "providerTypeName": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "id",
+                    "order",
+                    "providerTypeLogo",
+                    "providerTypeName"
+                ]
+            }
+        }
+    }
+}

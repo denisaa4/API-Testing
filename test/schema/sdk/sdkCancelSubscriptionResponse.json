@@ -1,0 +1,115 @@
+{
+    "type": "object",
+    "required": [
+        "data",
+        "error",
+        "errorMsg",
+        "errorScreen"
+    ],
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": ["string", "null"]
+        },
+        "errorScreen": {
+            "type": ["string", "null"]
+        },
+        "data": {
+            "type": "object",
+            "required": [
+                "userSubscriptionId",
+                "subscriptionId",
+                "availabilityStart",
+                "availabilityEnd",
+                "graceEnd",
+                "period",
+                "active",
+                "renewal",
+                "monthlyInvoices",
+                "usedPayments",
+                "subscriptionMonth",
+                "status",
+                "bonus",
+                "free"
+            ],
+            "properties": {
+                "userSubscriptionId": {
+                    "type": "integer"
+                },
+                "subscriptionId": {
+                    "type": "integer"
+                },
+                "availabilityStart": {
+                    "type": "string"
+                },
+                "availabilityEnd": {
+                    "type": "string"
+                },
+                "graceEnd": {
+                    "type": "string"
+                },
+                "period": {
+                    "type": "integer"
+                },
+                "active": {
+                    "type": "boolean"
+                },
+                "renewal": {
+                    "type": "boolean"
+                },
+                "monthlyInvoices": {
+                    "type": ["integer", "null"]
+                },
+                "usedPayments": {
+                    "type": ["integer", "null"]
+                },
+                "premiumSuppliers": {
+                    "type": ["integer", "null"]
+                },
+                "remainingPremiumSuppliers": {
+                    "type": ["integer", "null"]
+                },
+                "premiumPayments": {
+                    "type": ["integer", "null"]
+                },
+                "remainingPremiumPayments": {
+                    "type": ["integer", "null"]
+                },
+                "freeCampaignLimitDate": {
+                    "type": ["string", "null"]
+                },
+                "subscriptionMonth": {
+                    "type": "integer"
+                },
+                "status": {
+                    "type": "string"
+                },
+                "grace": {
+                    "type": ["object", "null"],
+                    "properties": {
+                        "status": {
+                            "type": "string"
+                        },
+                        "subscriptionId": {
+                            "type": "integer"
+                        },
+                        "usedPayments": {
+                            "type": "integer"
+                        },
+                        "premiumSuppliers": {
+                            "type": "integer"
+                        }
+                    }
+                },
+                "bonus": {
+                    "type": "boolean"
+                },
+                "free": {
+                    "type": "boolean"
+                }
+            }
+        }
+    }
+}

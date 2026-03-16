@@ -1,0 +1,36 @@
+{
+    "type": "object",
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": ["string", "null"]
+        },
+        "errorScreen": {
+            "type": ["string", "null"]
+        },
+        "data": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "iban": {
+                        "type": "string"
+                    },
+                    "alias": {
+                        "type": "string"
+                    },
+                    "balance": {
+                        "type": "number"
+                    },
+                    "accountHolderName": {
+                        "type": "string"
+                    }
+                },
+                "required": ["iban", "alias", "balance"]
+            }
+        }
+    },
+    "required": ["error", "data"]
+}

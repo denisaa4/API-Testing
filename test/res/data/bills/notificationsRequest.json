@@ -1,0 +1,8 @@
+{
+    "limit": 100,
+    "offset": 0,
+    "filters": {
+        "dateFrom": "2024-01-01",
+        "dateTo": "2024-12-31"
+    }
+}

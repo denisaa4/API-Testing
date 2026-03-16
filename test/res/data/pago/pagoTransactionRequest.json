@@ -1,0 +1,8 @@
+{
+    "entityId": "placeholder-entity-id",
+    "amount": 10.00,
+    "currency": "RON",
+    "cardId": "placeholder-card-id",
+    "description": "Test pago transaction",
+    "returnUrl": "https://example.com/return"
+}

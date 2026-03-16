@@ -1,0 +1,26 @@
+{
+  "gameId": 49,
+  "sessionId": 22,
+  "combinations": [
+    {
+      "combinationTypeId": 100,
+      "randomGenerated": true,
+      "numbers": [5, 9, 29, 38, 39, 42]
+    },
+    {
+      "combinationTypeId": 100,
+      "randomGenerated": true,
+      "numbers": [12, 14, 21, 22, 37, 38]
+    },
+    {
+      "combinationTypeId": 100,
+      "randomGenerated": true,
+      "numbers": [6, 16, 31, 38, 43, 48]
+    },
+    {
+      "combinationTypeId": 400,
+      "randomGenerated": true,
+      "numbers": [1]
+    }
+  ]
+}

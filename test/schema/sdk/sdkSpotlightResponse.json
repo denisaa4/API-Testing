@@ -1,0 +1,41 @@
+{
+    "type": "object",
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": ["string", "null"]
+        },
+        "errorScreen": {
+            "type": ["string", "null"]
+        },
+        "data": {
+            "type": "object",
+            "properties": {
+                "cic": {
+                    "type": "string"
+                },
+                "companyName": {
+                    "type": "string"
+                },
+                "status": {
+                    "type": "string"
+                },
+                "details": {
+                    "type": "object",
+                    "properties": {
+                        "registrationNumber": {
+                            "type": "string"
+                        },
+                        "address": {
+                            "type": "string"
+                        }
+                    }
+                }
+            },
+            "required": ["cic", "companyName", "status"]
+        }
+    },
+    "required": ["error", "data"]
+}

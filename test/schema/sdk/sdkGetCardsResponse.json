@@ -1,0 +1,48 @@
+{
+    "type": "object",
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": ["string", "null"]
+        },
+        "errorScreen": {
+            "type": ["string", "null"]
+        },
+        "data": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer"
+                    },
+                    "defaultCard": {
+                        "type": "boolean"
+                    },
+                    "alias": {
+                        "type": "string"
+                    },
+                    "cardType": {
+                        "type": "string"
+                    },
+                    "active": {
+                        "type": "boolean"
+                    },
+                    "cardInfo": {
+                        "type": "string"
+                    },
+                    "last4": {
+                        "type": "string"
+                    },
+                    "cardIconUrl": {
+                        "type": "string"
+                    }
+                },
+                "required": ["id", "defaultCard", "cardType", "active"]
+            }
+        }
+    },
+    "required": ["error", "data"]
+}

@@ -1,0 +1,162 @@
+================================================================================
+TEST EXECUTION REPORT
+================================================================================
+
+Test Group: bills
+Environment: sdk.staging
+Start Time: 2026-01-18T14:41:05.878Z
+End Time: 2026-01-18T14:41:15.570Z
+Total Duration: 9684ms
+
+================================================================================
+SUMMARY
+================================================================================
+Total Tests: 53
+✓ Passed: 30
+✗ Failed: 16
+○ Skipped: 7
+
+================================================================================
+TEST DETAILS
+================================================================================
+
+Suite: Check providers rest api validation tests
+--------------------------------------------------------------------------------
+  [✓] PASSED     should login and get token (361ms)
+  [✓] PASSED     should get the provider list (445ms)
+  [✓] PASSED     should get the provider top scanned list (187ms)
+  [✓] PASSED     should get the list of provider types (169ms)
+  [✓] PASSED     should get the list of top crawled providers (168ms)
+  [✓] PASSED     should get the list of static data (location icons) (170ms)
+
+Suite: Check account rest api validation tests
+--------------------------------------------------------------------------------
+  [✓] PASSED     should login and get token (163ms)
+  [✓] PASSED     should connect electrica account (284ms)
+  [✓] PASSED     should check account status of newly enrollment (285ms)
+  [✓] PASSED     should set location icon and alis for location (285ms)
+  [✓] PASSED     should hide location (232ms)
+  [✓] PASSED     should unhide location (229ms)
+  [✓] PASSED     should get bills from history (179ms)
+  [✓] PASSED     should delete newly connected account (206ms)
+
+Suite: Check account list and summary rest api validation tests
+--------------------------------------------------------------------------------
+  [✓] PASSED     should login and get token (155ms)
+  [✗] FAILED     should get list of all accounts (240ms)
+      Error: Error getting accounts list: undefined | expected [ { instancePath: '/data', …(4) } ] to be true: expected undefined to be false
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/accounts/checkAccountListAndSummary.test.js:58:20)
+          at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+  [✓] PASSED     should get accounts summary (244ms)
+
+Suite: Check scan bill rest api validation tests
+--------------------------------------------------------------------------------
+  [✓] PASSED     should login and get token (156ms)
+  [✓] PASSED     should get the barcode details (172ms)
+  [✗] FAILED     should scan electrica invoice (312ms)
+      Error: Error scan electrica invoice: undefined | expected [ { …(5) } ] to be true: expected undefined to be false
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/scan/checkScanApisFlow.test.js:82:20)
+          at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+  [✗] FAILED     should set new due date to previously scanned invoice (164ms)
+      Error: Error set new due date to previously scanned invoice: "" | Request failed with status code 400: expected true to be false
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/scan/checkScanApisFlow.test.js:108:20)
+          at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+  [✗] FAILED     should mark as paid (delete) previously scanned invoice (1ms)
+      Error: scannedInvoiceDueDate is required but not provided
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/scan/checkScanApisFlow.test.js:120:19)
+          at process.processImmediate (node:internal/timers:511:21)
+
+Suite: Check invoice rest api validation tests
+--------------------------------------------------------------------------------
+  [✓] PASSED     should login and get token (173ms)
+  [○] SKIPPED    should get invoice PDF (0ms)
+  [○] SKIPPED    should generate OP for invoice by partner (0ms)
+
+Suite: Check invoice delete rest api validation tests
+--------------------------------------------------------------------------------
+  [✓] PASSED     should login and get token (175ms)
+  [○] SKIPPED    should delete invoice by id (0ms)
+
+Suite: Check notifications rest api validation tests
+--------------------------------------------------------------------------------
+  [✓] PASSED     should login and get token (175ms)
+  [✗] FAILED     should get list of users with new bills (174ms)
+      Error: Error getting list of users with new bills: {"error":"access_denied","error_description":"Access is denied"} | Request failed with status code 403: expected true to be false
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/notifications/checkNotificationsApisFlow.test.js:55:20)
+          at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+  [✗] FAILED     should get list of users with accounts having due bills (182ms)
+      Error: Error getting list of users with accounts having due bills: {"error":"access_denied","error_description":"Access is denied"} | Request failed with status code 403: expected true to be false
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/notifications/checkNotificationsApisFlow.test.js:78:20)
+          at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+Suite: Check internal rest api validation tests
+--------------------------------------------------------------------------------
+  [✓] PASSED     should login and get token (161ms)
+  [✗] FAILED     should refresh account (169ms)
+      Error: Error refreshing account: {"error":"access_denied","error_description":"Access is denied"} | Request failed with status code 403: expected true to be false
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/internal/checkInternalApisFlow.test.js:55:20)
+          at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+Suite: Check spotlight rest api validation tests
+--------------------------------------------------------------------------------
+  [✓] PASSED     should login and get token (158ms)
+  [○] SKIPPED    should get spotlight data by CIC (0ms)
+
+Suite: Check subscriptions rest api validation tests
+--------------------------------------------------------------------------------
+  [✓] PASSED     should login and get token (174ms)
+  [✓] PASSED     should get subscriptions list (182ms)
+  [✗] FAILED     should get user current subscription (218ms)
+      Error: Error getting user current subscription: undefined | expected [ { …(5) } ] to be true: expected undefined to be false
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/subscriptions/checkSubscriptionsApisFlow.test.js:76:20)
+          at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+  [✗] FAILED     should get user subscription status (175ms)
+      Error: Error getting user subscription status: "" | Request failed with status code 404: expected true to be false
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/subscriptions/checkSubscriptionsApisFlow.test.js:99:20)
+          at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+  [✓] PASSED     should get campaigns (192ms)
+  [✗] FAILED     should create subscription (205ms)
+      Error: Error creating subscription: undefined | expected { error: true, …(3) } to have property 'error' of false, but got true: expected undefined to be false
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/subscriptions/checkSubscriptionsApisFlow.test.js:149:20)
+          at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+  [✗] FAILED     should cancel active subscription (207ms)
+      Error: Error canceling subscription: undefined | expected { error: true, …(3) } to have property 'error' of false, but got true: expected undefined to be false
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/subscriptions/checkSubscriptionsApisFlow.test.js:171:20)
+          at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+Suite: Check payments rest api validation tests
+--------------------------------------------------------------------------------
+  [✓] PASSED     should login and get token (158ms)
+  [✗] FAILED     should check user limits (189ms)
+      Error: Error checking user limits: undefined | expected { error: true, …(3) } to have property 'error' of false, but got true: expected undefined to be false
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/payments/checkPaymentsApisFlow.test.js:57:20)
+          at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+  [○] SKIPPED    should get payment status (0ms)
+  [✓] PASSED     should get bank accounts (656ms)
+  [✗] FAILED     should start BCR transaction (189ms)
+      Error: Error starting BCR transaction: undefined | expected { error: true, …(3) } to have property 'error' of false, but got true: expected undefined to be false
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/payments/checkPaymentsApisFlow.test.js:136:20)
+          at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+  [✗] FAILED     should get BCR transaction status (172ms)
+      Error: Error getting BCR transaction status: "" | Request failed with status code 400: expected true to be false
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/payments/checkPaymentsApisFlow.test.js:160:20)
+          at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+  [✗] FAILED     should start Salt payment transaction (185ms)
+      Error: Error starting Salt payment transaction: undefined | expected { error: true, …(3) } to have property 'error' of false, but got true: expected undefined to be false
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/payments/checkPaymentsApisFlow.test.js:184:20)
+          at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+  [✗] FAILED     should get Salt entity status (194ms)
+      Error: Error getting Salt entity status: "" | Request failed with status code 400: expected true to be false
+          at Context.<anonymous> (file:///Users/alexandrupopescu/Library/Mobile%20Documents/com%7Eapple%7ECloudDocs/Documents/0.%20AI%20all%20the%20way/API%20testing/API-testing/test/src/bills/payments/checkPaymentsApisFlow.test.js:208:20)
+          at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+  [✓] PASSED     should get cards (215ms)
+
+Suite: Check user delete rest api validation tests
+--------------------------------------------------------------------------------
+  [✓] PASSED     should login and get token (162ms)
+  [○] SKIPPED    should delete user data (0ms)
+  [○] SKIPPED    should delete user by client ID (0ms)
+
+================================================================================
+END OF REPORT
+================================================================================

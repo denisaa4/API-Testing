@@ -1,0 +1,22 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+        "error": { "type": "boolean" },
+        "errorMsg": { "type": ["string", "null"] },
+        "errorScreen": { "type": ["object", "null"] },
+        "data": {
+            "type": "object",
+            "properties": {
+                "uuid": { "type": "string" },
+                "rcaExpiry": { "type": ["string", "null"] },
+                "itpExpiry": { "type": ["string", "null"] },
+                "vignetteExpiry": { "type": ["string", "null"] },
+                "rcaStatus": { "type": ["string", "null"] },
+                "itpStatus": { "type": ["string", "null"] },
+                "vignetteStatus": { "type": ["string", "null"] }
+            }
+        }
+    },
+    "required": ["error", "data"]
+}

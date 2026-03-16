@@ -1,0 +1,89 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TicketDTO",
+  "type": "object",
+  "properties": {
+    "ticketId": {
+      "type": "number"
+    },
+    "gameId": {
+      "type": "number"
+    },
+    "status": {
+      "type": ["string", "null"]
+    },
+    "price": {
+      "type": "number"
+    },
+    "ticketFee": {
+      "type": "number"
+    },
+    "number": {
+      "type": ["string", "null"]
+    },
+    "transaction": {
+      "type": ["object", "null"]
+    },
+    "barcode": {
+      "type": ["string", "null"]
+    },
+    "cloudFileId": {
+      "type": ["string", "null"]
+    },
+    "hasWinning": {
+      "type": ["boolean", "null"]
+    },
+    "gameSession": {
+      "type": "object",
+      "properties": {
+        "gameSessionId": {
+          "type": "number"
+        },
+        "playTime": {
+          "type": "string"
+        },
+        "results": {
+          "type": "array"
+        }
+      },
+      "required": ["gameSessionId", "playTime"]
+    },
+    "combinations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "ticketCombinationId": {
+            "type": "number"
+          },
+          "sortingPosition": {
+            "type": "number"
+          },
+          "combinationTypeId": {
+            "type": "number"
+          },
+          "randomGenerated": {
+            "type": "boolean"
+          },
+          "played": {
+            "type": "boolean"
+          },
+          "combinationPrice": {
+            "type": "number"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": ["ticketCombinationId", "combinationTypeId", "values"]
+      }
+    },
+    "winnings": {
+      "type": ["array", "null"]
+    }
+  },
+  "required": ["ticketId", "gameId", "price", "ticketFee", "combinations", "gameSession"]
+}

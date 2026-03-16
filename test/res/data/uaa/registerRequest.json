@@ -1,0 +1,8 @@
+{
+    "email": "test@example.com",
+    "password": "TestPassword123!",
+    "firstName": "Test",
+    "lastName": "User",
+    "phone": "+40712345678",
+    "acceptTerms": true
+}

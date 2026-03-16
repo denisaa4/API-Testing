@@ -1,0 +1,19 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+        "error": { "type": "boolean" },
+        "errorMsg": { "type": ["string", "null"] },
+        "errorScreen": { "type": ["object", "null"] },
+        "data": {
+            "type": ["object", "null"],
+            "properties": {
+                "success": { "type": "boolean" },
+                "offerId": { "type": ["string", "integer", "null"] },
+                "status": { "type": ["string", "null"] },
+                "message": { "type": ["string", "null"] }
+            }
+        }
+    },
+    "required": ["error"]
+}

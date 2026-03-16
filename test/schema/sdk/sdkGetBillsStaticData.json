@@ -1,0 +1,56 @@
+{
+    "type": "object",
+    "required": [
+        "data",
+        "error",
+        "errorMsg",
+        "errorScreen"
+    ],
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": "null"
+        },
+        "errorScreen": {
+            "type": "null"
+        },
+        "data": {
+            "type": "object",
+            "required": [
+                "locationIcons"
+            ],
+            "properties": {
+                "locationIcons": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "integer"
+                            },
+                            "name": {
+                                "type": "string"
+                            },
+                            "iconUrl": {
+                                "type": "string"
+                            },
+                            "order": {
+                                "type": "integer"
+                            },
+                            "default": {
+                                "type": "boolean"
+                            }
+                        },
+                        "required": [
+                            "iconUrl",
+                            "id",
+                            "name"
+                        ]
+                    }
+                }
+            }
+        }
+    }
+}

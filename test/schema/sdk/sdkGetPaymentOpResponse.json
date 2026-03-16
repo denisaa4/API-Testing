@@ -1,0 +1,30 @@
+{
+    "type": "object",
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": ["string", "null"]
+        },
+        "data": {
+            "type": "object",
+            "properties": {
+                "opCode": {
+                    "type": "string"
+                },
+                "amount": {
+                    "type": "number"
+                },
+                "currency": {
+                    "type": "string"
+                },
+                "invoiceId": {
+                    "type": "string"
+                }
+            },
+            "required": ["opCode", "amount", "currency", "invoiceId"]
+        }
+    },
+    "required": ["error", "errorMsg", "data"]
+}

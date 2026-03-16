@@ -1,0 +1,15 @@
+{
+    "info": "plata totala cu puncte cu card existent facturi multiple",
+    "entityType": "invoice",
+    "cardId": 344737,
+    "payableEntities": [
+        {
+            "id": 130046549046
+        },
+         {
+            "id": 130046549046
+        }
+    ],
+    "deviceFingerprint": null,
+    "points": 1185
+}

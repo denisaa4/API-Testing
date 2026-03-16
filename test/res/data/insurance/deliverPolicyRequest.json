@@ -1,0 +1,5 @@
+{
+    "policyId": "placeholder-policy-id",
+    "deliveryMethod": "email",
+    "email": "test@example.com"
+}

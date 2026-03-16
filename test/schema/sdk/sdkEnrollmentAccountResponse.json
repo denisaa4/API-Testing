@@ -1,0 +1,131 @@
+{
+    "type": "object",
+    "required": [
+        "data",
+        "error",
+        "errorMsg",
+        "errorScreen"
+    ],
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": "null"
+        },
+        "errorScreen": {
+            "type": "null"
+        },
+        "data": {
+            "type": "object",
+            "required": [
+                "id",
+                "locations",
+                "scanned",
+                "uri",
+                "username"
+            ],
+            "properties": {
+                "id": {
+                    "type": "integer"
+                },
+                "username": {
+                    "type": "string"
+                },
+                "uri": {
+                    "type": "string"
+                },
+                "scanned": {
+                    "type": "boolean"
+                },
+                "locations": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "id": {
+                                "type": "integer"
+                            },
+                            "service": {
+                                "type": "string"
+                            },
+                            "details": {
+                                "type": [
+                                    "null",
+                                    "string"
+                                ]
+                            },
+                            "identifier": {
+                                "type": "string"
+                            },
+                            "hidden": {
+                                "type": "boolean"
+                            },
+                            "alias": {
+                                "type": "string"
+                            },
+                            "locationIcon": {
+                                "type": ["null","integer"]
+                            },
+                            "invoices": {
+                                "type": "array",
+                                "items": {
+                                    "type": "object",
+                                    "properties": {
+                                        "id": {
+                                            "type": "integer"
+                                        },
+                                        "ref": {
+                                            "type": "string"
+                                        },
+                                        "amountDue": {
+                                            "type": "number"
+                                        },
+                                        "amount": {
+                                            "type": "number"
+                                        },
+                                        "hasPDF": {
+                                            "type": "boolean"
+                                        },
+                                        "issueDate": {
+                                            "type": "string"
+                                        },
+                                        "dueDate": {
+                                            "type": "string"
+                                        },
+                                        "status": {
+                                            "type": [
+                                                "null",
+                                                "string"
+                                            ]
+                                        }
+                                    },
+                                    "required": [
+                                        "amount",
+                                        "amountDue",
+                                        "dueDate",
+                                        "hasPDF",
+                                        "id",
+                                        "issueDate",
+                                        "ref",
+                                        "status"
+                                    ]
+                                }
+                            }
+                        },
+                        "required": [
+                            "alias",
+                            "details",
+                            "hidden",
+                            "id",
+                            "identifier",
+                            "invoices",
+                            "locationIcon",
+                            "service"
+                        ]
+                    }
+                }
+            }
+        }
+    }
+}

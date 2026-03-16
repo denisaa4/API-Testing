@@ -1,0 +1,21 @@
+{
+    "addressUUID": "d8e2326c-f895-40df-8bb6-afc9d9c1a734",
+    "brandId": 1028,
+    "categoryId": 5,
+    "cc": 0,
+    "color": "Hdhdh",
+    "fuelTypeId": 1,
+    "identityCard": "Z123456",
+    "inLeasing": false,
+    "informUser": false,
+    "maxWeight": 2458,
+    "model": "X",
+    "power": 576,
+    "rcas": [],
+    "registrationNumber": "BV07QWE",
+    "seats": 5,
+    "uuid": "1d52270d-cae0-4221-aa93-745dde20f40e",
+    "vehiclePurposeId": 1,
+    "vin": "BZHSBSJSN",
+    "year": 2020
+}

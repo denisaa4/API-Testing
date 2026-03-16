@@ -1,0 +1,22 @@
+{
+  "uuid": "ec25ff67-ed3b-491b-a8e1-4757a02fe5ef",
+  "firstName": "George",
+  "lastName": "Chitu",
+  "cnp": "1851101090103",
+  "phoneNumber": "767978693",
+  "address": {
+    "addressName": "myHome",
+    "countyId": 1535,
+    "cityId": 6023,
+    "street": "Harmanului",
+    "streetNumber": "307F",
+    "building": null,
+    "buildingNumber": null,
+    "floor": null,
+    "apartment": null,
+    "postalCode": "5070115",
+    "iconId": 1,
+    "defaultAddress": true,
+    "createdAt": 1664260881621
+  }
+}

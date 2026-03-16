@@ -1,0 +1,19 @@
+{
+    "type": "object",
+    "required": [
+        "accessToken",
+        "errorMessage",
+        "expirationDate"
+    ],
+    "properties": {
+        "accessToken": {
+            "type": "string"
+        },
+        "expirationDate": {
+            "type": "integer"
+        },
+        "errorMessage": {
+            "type": "null"
+        }
+    }
+}

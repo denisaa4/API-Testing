@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CountryListResponse",
+  "type": "object",
+  "properties": {
+    "countries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "countryId": { "type": "integer" },
+          "name": { "type": "string" },
+          "code": { "type": "string" },
+          "logoUrl": { "type": "string" }
+        },
+        "required": ["countryId", "name"]
+      }
+    },
+    "topCountries": {
+      "type": "array",
+      "items": { "type": "integer" }
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "name": { "type": "string" },
+          "logoUrl": { "type": "string" },
+          "countryIds": {
+            "type": "array",
+            "items": { "type": "integer" }
+          }
+        },
+        "required": ["id", "name"]
+      }
+    },
+    "global": {
+      "type": ["object", "null"],
+      "properties": {
+        "id": { "type": "integer" },
+        "name": { "type": "string" },
+        "logoUrl": { "type": "string" }
+      }
+    }
+  },
+  "required": ["countries", "topCountries", "regions"]
+}

@@ -1,0 +1,7 @@
+{
+    "amount": 10.00,
+    "currency": "RON",
+    "sourceCardId": "placeholder-source-card-id",
+    "destinationAccount": "placeholder-destination-account",
+    "description": "Test money transfer"
+}

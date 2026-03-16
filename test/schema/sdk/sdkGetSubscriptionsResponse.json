@@ -1,0 +1,97 @@
+{
+    "type": "object",
+    "required": [
+        "data",
+        "error",
+        "errorMsg",
+        "errorScreen"
+    ],
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": "null"
+        },
+        "errorScreen": {
+            "type": "null"
+        },
+        "data": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "subscriptionId": {
+                        "type": "integer"
+                    },
+                    "subscriptionName": {
+                        "type": "string"
+                    },
+                    "subscriptionKey": {
+                        "type": "string"
+                    },
+                    "monthlyPrice": {
+                        "type": "number"
+                    },
+                    "yearlyPrice": {
+                        "type": "number"
+                    },
+                    "weight": {
+                        "type": "integer"
+                    },
+                    "premiumPayments": {
+                        "type": "integer"
+                    },
+                    "trialAvailable": {
+                        "type": "boolean"
+                    },
+                    "subscriptionState": {
+                        "type": "string"
+                    },
+                    "subscriptionFeatures": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "featureKey": {
+                                    "type": "string"
+                                },
+                                "featureName": {
+                                    "type": "string"
+                                },
+                                "featureDescription": {
+                                    "type": "string"
+                                },
+                                "comingSoon": {
+                                    "type": "boolean"
+                                }
+                            },
+                            "required": [
+                                "comingSoon",
+                                "featureDescription",
+                                "featureKey",
+                                "featureName"
+                            ]
+                        }
+                    },
+                    "free": {
+                        "type": "boolean"
+                    }
+                },
+                "required": [
+                    "free",
+                    "monthlyPrice",
+                    "premiumPayments",
+                    "subscriptionFeatures",
+                    "subscriptionId",
+                    "subscriptionKey",
+                    "subscriptionName",
+                    "subscriptionState",
+                    "trialAvailable",
+                    "weight",
+                    "yearlyPrice"
+                ]
+            }
+        }
+    }
+}

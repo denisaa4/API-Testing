@@ -1,0 +1,71 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LotoPersonDTO",
+  "type": "object",
+  "properties": {
+    "uuid": {
+      "type": ["string", "null"]
+    },
+    "firstName": {
+      "type": ["string", "null"]
+    },
+    "lastName": {
+      "type": ["string", "null"]
+    },
+    "cnp": {
+      "type": ["string", "null"]
+    },
+    "phoneNumber": {
+      "type": ["string", "null"]
+    },
+    "address": {
+      "type": ["object", "null"],
+      "properties": {
+        "uuid": {
+          "type": ["string", "null"]
+        },
+        "addressName": {
+          "type": "string"
+        },
+        "countyId": {
+          "type": "number"
+        },
+        "cityId": {
+          "type": "number"
+        },
+        "street": {
+          "type": "string"
+        },
+        "streetNumber": {
+          "type": "string"
+        },
+        "building": {
+          "type": ["string", "null"]
+        },
+        "buildingNumber": {
+          "type": ["string", "null"]
+        },
+        "floor": {
+          "type": ["string", "null"]
+        },
+        "apartment": {
+          "type": ["string", "null"]
+        },
+        "postalCode": {
+          "type": "string"
+        },
+        "iconId": {
+          "type": "number"
+        },
+        "defaultAddress": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "number"
+        }
+      },
+      "required": ["uuid", "addressName", "countyId", "cityId", "street", "streetNumber", "postalCode", "iconId", "defaultAddress", "createdAt"]
+    }
+  },
+  "required": ["uuid", "firstName", "lastName", "cnp", "address"]
+}

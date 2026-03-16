@@ -1,0 +1,11 @@
+{
+    "info": "plata partiala cu puncte cu card nou",
+    "entityType": "invoice",
+    "payableEntities": [
+        {
+            "id": 130046549048
+        }
+    ],
+    "deviceFingerprint": null,
+    "points": 152
+}

@@ -1,0 +1,97 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "required": [
+        "error"
+    ],
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": ["string", "null"]
+        },
+        "errorScreen": {
+            "type": ["object", "null"]
+        },
+        "data": {
+            "type": ["object", "null"],
+            "properties": {
+                "userSubscriptionId": {
+                    "type": "integer"
+                },
+                "subscriptionId": {
+                    "type": "integer"
+                },
+                "availabilityStart": {
+                    "type": "string"
+                },
+                "availabilityEnd": {
+                    "type": "string"
+                },
+                "graceEnd": {
+                    "type": "string"
+                },
+                "period": {
+                    "type": "integer"
+                },
+                "active": {
+                    "type": "boolean"
+                },
+                "renewal": {
+                    "type": "boolean"
+                },
+                "monthlyInvoices": {
+                    "type": ["integer", "null"]
+                },
+                "usedPayments": {
+                    "type": ["integer", "null"]
+                },
+                "premiumSuppliers": {
+                    "type": ["integer", "null"]
+                },
+                "remainingPremiumSuppliers": {
+                    "type": ["integer", "null"]
+                },
+                "premiumPayments": {
+                    "type": ["integer", "null"]
+                },
+                "remainingPremiumPayments": {
+                    "type": ["integer", "null"]
+                },
+                "freeCampaignLimitDate": {
+                    "type": ["string", "null"]
+                },
+                "subscriptionMonth": {
+                    "type": ["integer", "null"]
+                },
+                "status": {
+                    "type": ["string", "null"]
+                },
+                "grace": {
+                    "type": ["object", "null"],
+                    "properties": {
+                        "status": {
+                            "type": "string"
+                        },
+                        "subscriptionId": {
+                            "type": "integer"
+                        },
+                        "usedPayments": {
+                            "type": "integer"
+                        },
+                        "premiumSuppliers": {
+                            "type": "integer"
+                        }
+                    }
+                },
+                "bonus": {
+                    "type": "boolean"
+                },
+                "free": {
+                    "type": "boolean"
+                }
+            }
+        }
+    }
+}

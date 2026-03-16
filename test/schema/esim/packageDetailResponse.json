@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PackageDetailResponse",
+  "type": "object",
+  "properties": {
+    "id": { "type": "string" },
+    "title": { "type": "string" },
+    "price": { "type": "number" },
+    "validity": { "type": "integer" },
+    "rechargeability": { "type": "boolean" },
+    "unlimited": { "type": "boolean" },
+    "fairUsagePolicy": { "type": ["string", "null"] },
+    "coverage": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "code": { "type": "string" },
+        "logoUrl": { "type": "string" }
+      }
+    },
+    "countries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "countryId": { "type": "integer" },
+          "name": { "type": "string" },
+          "code": { "type": "string" },
+          "logoUrl": { "type": "string" },
+          "networks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "types": {
+                  "type": "array",
+                  "items": { "type": "string" }
+                }
+              }
+            }
+          }
+        },
+        "required": ["countryId", "name"]
+      }
+    }
+  },
+  "required": ["id", "price"]
+}

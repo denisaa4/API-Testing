@@ -1,0 +1,7 @@
+{
+    "entityId": "placeholder-entity-id",
+    "amount": 10.00,
+    "currency": "RON",
+    "paymentMethod": "card",
+    "description": "Test generic transaction"
+}

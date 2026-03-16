@@ -1,0 +1,7 @@
+{
+  "HOST": "https://prelive.pago.cloud",
+  "APP_USER": "pago-mobile-app",
+  "PASSWORD": "pago-mobile-app-secret",
+  "APPID": "bbfd7d31-2c01-448b-a0d5-44ce3e4d2676",
+  "AUTH_TYPE": "pago"
+}

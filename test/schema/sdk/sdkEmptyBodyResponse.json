@@ -1,0 +1,23 @@
+{
+    "type": "object",
+    "required": [
+        "data",
+        "error",
+        "errorMsg",
+        "errorScreen"
+    ],
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": "null"
+        },
+        "errorScreen": {
+            "type": "null"
+        },
+        "data": {
+            "type": "null"
+        }
+    }
+}

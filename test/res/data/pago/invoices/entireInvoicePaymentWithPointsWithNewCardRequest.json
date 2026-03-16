@@ -1,0 +1,11 @@
+{
+    "info": "plata totala cu puncte cu card nou",
+    "entityType": "invoice",
+    "payableEntities": [
+        {
+            "id": 130046549045
+        }
+    ],
+    "deviceFingerprint": null,
+    "points": 552
+}

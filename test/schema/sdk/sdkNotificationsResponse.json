@@ -1,0 +1,39 @@
+{
+    "type": "object",
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": ["string", "null"]
+        },
+        "data": {
+            "type": "object",
+            "properties": {
+                "users": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "userId": {
+                                "type": "string"
+                            },
+                            "email": {
+                                "type": "string"
+                            },
+                            "billsCount": {
+                                "type": "number"
+                            }
+                        },
+                        "required": ["userId", "email", "billsCount"]
+                    }
+                },
+                "totalCount": {
+                    "type": "number"
+                }
+            },
+            "required": ["users", "totalCount"]
+        }
+    },
+    "required": ["error", "errorMsg", "data"]
+}

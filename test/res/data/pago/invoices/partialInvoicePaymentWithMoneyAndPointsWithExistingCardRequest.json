@@ -1,0 +1,13 @@
+{
+    "info": "plata partiala cu bani si puncte",
+    "entityType": "invoice",
+    "cardId": 344737,
+    "payableEntities": [
+        {
+            "id": 130046549047,
+            "amount": "3"
+        }
+    ],
+    "deviceFingerprint": null,
+    "points": 100
+}

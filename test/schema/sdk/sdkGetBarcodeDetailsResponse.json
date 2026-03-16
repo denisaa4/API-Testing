@@ -1,0 +1,39 @@
+{
+    "type": "object",
+    "required": [
+        "data",
+        "error",
+        "errorMsg",
+        "errorScreen"
+    ],
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": "null"
+        },
+        "errorScreen": {
+            "type": "null"
+        },
+        "data": {
+            "type": "object",
+            "required": [
+                "amount",
+                "clientCode",
+                "uri"
+            ],
+            "properties": {
+                "clientCode": {
+                    "type": ["string", "null"]
+                },
+                "amount": {
+                    "type": "number"
+                },
+                "uri": {
+                    "type": "string"
+                }
+            }
+        }
+    }
+}

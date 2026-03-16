@@ -1,0 +1,71 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "required": ["error"],
+    "properties": {
+        "error": { "type": "boolean" },
+        "errorMsg": { "type": ["string", "null"] },
+        "errorScreen": { "type": ["object", "null"] },
+        "data": {
+            "type": ["object", "null"],
+            "properties": {
+                "activeAccounts": {
+                    "type": "array",
+                    "items": { "$ref": "#/$defs/AccountDTO" }
+                },
+                "suspendedAccounts": {
+                    "type": "array",
+                    "items": { "$ref": "#/$defs/AccountDTO" }
+                },
+                "validationAccounts": {
+                    "type": "array",
+                    "items": { "$ref": "#/$defs/AccountDTO" }
+                }
+            }
+        }
+    },
+    "$defs": {
+        "AccountDTO": {
+            "type": "object",
+            "properties": {
+                "id": { "type": "number" },
+                "username": { "type": "string" },
+                "uri": { "type": "string" },
+                "scanned": { "type": "boolean" },
+                "locations": {
+                    "type": "array",
+                    "items": { "$ref": "#/$defs/LocationDTO" }
+                }
+            }
+        },
+        "LocationDTO": {
+            "type": "object",
+            "properties": {
+                "id": { "type": "number" },
+                "service": { "type": ["string", "null"] },
+                "details": { "type": ["string", "null"] },
+                "identifier": { },
+                "alias": { "type": ["string", "null"] },
+                "locationIcon": { "type": ["number", "null"] },
+                "hidden": { "type": "boolean" },
+                "invoices": {
+                    "type": "array",
+                    "items": { "$ref": "#/$defs/InvoiceDTO" }
+                }
+            }
+        },
+        "InvoiceDTO": {
+            "type": "object",
+            "properties": {
+                "id": { "type": "number" },
+                "ref": { "type": "string" },
+                "amountDue": { "type": "number" },
+                "amount": { "type": "number" },
+                "hasPDF": { "type": "boolean" },
+                "issueDate": { "type": "string" },
+                "dueDate": { "type": "string" },
+                "status": { "type": ["string", "null"] }
+            }
+        }
+    }
+}

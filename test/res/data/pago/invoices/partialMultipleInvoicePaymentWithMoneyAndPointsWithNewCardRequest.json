@@ -1,0 +1,15 @@
+{
+    "info": "plata partiala cu bani si puncte cu card nou facturi multiple",
+    "entityType": "invoice",
+    "payableEntities": [
+        {
+            "id": 130046549046
+        },
+         {
+            "id": 130046549046,
+            "amount": "1.33"
+        }
+    ],
+    "deviceFingerprint": null,
+    "points": 555
+}

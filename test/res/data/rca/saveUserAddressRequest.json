@@ -1,0 +1,14 @@
+{
+    "addressName":"myHome",
+    "countyId":1535,
+    "cityId":6023,
+    "street":"Harmanului",
+    "streetNumber":"307F",
+    "building":null,
+    "buildingNumber":null,
+    "floor":null,
+    "apartment":null,
+    "postalCode":"5070115",
+    "iconId":1,
+    "defaultAddress":true
+}

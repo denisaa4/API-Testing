@@ -1,0 +1,6 @@
+{
+    "invoiceId": "test-salt-invoice-456",
+    "amount": 200.00,
+    "currency": "RON",
+    "paymentMethod": "card"
+}

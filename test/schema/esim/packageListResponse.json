@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PackageListResponse",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": { "type": "string" },
+      "title": { "type": "string" },
+      "price": { "type": "number" },
+      "validity": { "type": "integer" },
+      "logoUrl": { "type": "string" },
+      "packageName": { "type": "string" },
+      "unlimited": { "type": "boolean" },
+      "fairUsagePolicy": { "type": ["string", "null"] }
+    },
+    "required": ["id", "price"]
+  }
+}

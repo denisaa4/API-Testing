@@ -1,0 +1,70 @@
+# Test Coverage & Flow Analysis Summary
+
+This document summarizes the current state of test coverage and flow gaps within the `core-api-tests` repository.
+
+## 1. Test Architecture & Framework
+
+-   **Framework**: `Mocha` (runner) + `Chai` (assertions) + `Mochawesome` (reporting).
+-   **Validation**: `AJV` for JSON Schema validation of all API responses.
+-   **Client**: Custom `Axios` wrappers (`ApiSdkClient`, `ApiPagoAppClient`) handling auth injection.
+-   **State Management**: Tests are stateful and sequential within a file, using `global` variables (e.g., `global.accessToken`, `global.electricaId`) to pass data between steps. This mimics user flows but makes tests dependent on order.
+
+## 2. Active Test Suites (Enabled in `main.js`)
+
+The following domains have active tests enabled in the main runner.
+
+### Bills Domain (`--group=bills`)
+-   **Coverage Type**: End-to-End Stateful Flows.
+-   **Active Files**:
+    1.  `providers/checkProvidersApisFlow.test.js`: Likely covers fetching provider lists.
+    2.  `accounts/checkAccountApisFlow.test.js`: **High Coverage**.
+        -   Login & Token Auth.
+        -   Connect Provider (`electrica.crawler`).
+        -   Check Account Status.
+        -   Update Location Alias.
+        -   Hide/Unhide Location.
+        -   Get Bills History.
+        -   Delete Account.
+    3.  `scan/checkScanApisFlow.test.js`: Invoice scanning flows.
+    4.  `subscriptions/checkSubscriptionsApisFlow.test.js`: Subscription management.
+
+### RCA Domain (`--group=rca`)
+-   **Coverage Type**: Functional/Endpoint specific.
+-   **Active Files**:
+    -   Auth: `doRcaAuthRequest.test.js`
+    -   Addresses: `postUserAddresses.test.js`, `getUserAddresses.test.js`
+    -   Initial State: `postSaveCar.test.js`, `deleteCar.test.js`
+
+### Pago App Domain (`--group=pago`)
+-   **Coverage Type**: Smoke/Sanity.
+-   **Active Files**:
+    -   `checkPagoAppAccountsValid.test.js`
+
+### iPay Domain (`--group=ipay`)
+-   **Coverage Type**: Payment Flows.
+-   **Active Files**:
+    -   `invoices/checkInvoicePaymentsWithExistingCard.test.js`
+    -   `invoices/checkInvoicePaymentsWithNewAddedCard.test.js`
+    -   `invoices/checkMultipleInvoicepaymentsWithNewAddedCard.test.js`
+    -   `invoices/checkMultipleInvoicePaymentsWithExistingCard.test.js`
+
+## 3. Coverage Gaps & Disabled Tests
+
+Critical discovery: Several test files exist in the codebase but are **commented out** in `test/src/main.js`, indicating "Implementation vs Execution" gaps.
+
+### Disabled Bills Tests
+These files exist in `test/src/bills/` but are not running:
+-   `invoices/checkInvoiceApisFlow.test.js`: **Major Gap**. Likely covers fetching/managing specific invoices.
+-   `notifications/checkNotificationsApisFlow.test.js`: Missing coverage for push/email notifications.
+-   `internal/checkInternalApisFlow.test.js`: Internal/Admin API coverage missing.
+-   `spotlight/checkSpotlightApisFlow.test.js`: Spotlight feature coverage missing.
+-   `payments/checkPaymentsApisFlow.test.js`: Payment execution flow coverage missing.
+
+### Disabled Pago Tests
+-   `getTopProvidersList.test.js` is commented out.
+
+## 4. Observations & Recommendations
+
+1.  **Flow Dependency**: The flows in `bills` are excellent for simulating real user behavior but are fragile. If step 2 (Connect Account) fails, all subsequent steps (Hide, Delete) fail.
+2.  **Missing Domains**: `invoices` and `payments` are crucial core domains but are currently disabled. Re-enabling and debugging these should be a priority.
+3.  **Schema Validation**: The project has strong contract testing via `AJV`. Every response is validated against a schema, ensuring API structure compliance.

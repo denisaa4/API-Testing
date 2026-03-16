@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LotoPostProfileErrorResponse",
+  "type": "object",
+  "properties": {
+    "error": {
+      "type": "boolean",
+      "const": true
+    },
+    "errorMsg": {
+      "type": "string"
+    },
+    "errorScreen": {
+      "type": "object",
+      "properties": {
+        "message": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "subtitle": {
+          "type": ["string", "null"]
+        },
+        "logoUrl": {
+          "type": "string"
+        },
+        "screenType": {
+          "type": "string"
+        },
+        "actions": {
+          "type": ["array", "null"]
+        }
+      },
+      "required": ["message", "title", "screenType"]
+    },
+    "data": {
+      "type": "null"
+    }
+  },
+  "required": ["error", "errorMsg", "errorScreen", "data"]
+}

@@ -1,0 +1,27 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+        "error": { "type": "boolean" },
+        "errorMsg": { "type": ["string", "null"] },
+        "errorScreen": { "type": ["object", "null"] },
+        "data": {
+            "type": ["array", "null"],
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": { "type": ["string", "integer", "null"] },
+                    "maskedPan": { "type": ["string", "null"] },
+                    "cardType": { "type": ["string", "null"] },
+                    "brand": { "type": ["string", "null"] },
+                    "expiryMonth": { "type": ["string", "integer", "null"] },
+                    "expiryYear": { "type": ["string", "integer", "null"] },
+                    "isDefault": { "type": ["boolean", "null"] },
+                    "alias": { "type": ["string", "null"] },
+                    "status": { "type": ["string", "null"] }
+                }
+            }
+        }
+    },
+    "required": ["error"]
+}

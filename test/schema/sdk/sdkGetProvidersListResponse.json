@@ -1,0 +1,263 @@
+{
+    "type": "object",
+    "required": [
+        "data",
+        "error",
+        "errorMsg",
+        "errorScreen"
+    ],
+    "properties": {
+        "error": {
+            "type": "boolean"
+        },
+        "errorMsg": {
+            "type": "null"
+        },
+        "errorScreen": {
+            "type": "null"
+        },
+        "data": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {
+                        "type": "integer"
+                    },
+                    "name": {
+                        "type": "string"
+                    },
+                    "providerTypes": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "id": {
+                                    "type": "integer"
+                                },
+                                "order": {
+                                    "type": "integer"
+                                },
+                                "defaultType": {
+                                    "type": "boolean"
+                                }
+                            },
+                            "required": [
+                                "defaultType",
+                                "id",
+                                "order"
+                            ]
+                        }
+                    },
+                    "uri": {
+                        "type": "string"
+                    },
+                    "providerFields": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "id": {
+                                    "type": "integer"
+                                },
+                                "name": {
+                                    "type": "string"
+                                },
+                                "label": {
+                                    "type": "string"
+                                },
+                                "hint": {
+                                    "type": ["string", "null"]
+                                },
+                                "detailsScreen": {
+                                    "type": "object",
+                                    "properties": {
+                                        "message": {
+                                            "type": [
+                                                "null",
+                                                "string"
+                                            ]
+                                        },
+                                        "title": {
+                                            "type": [
+                                                "null",
+                                                "string"
+                                            ]
+                                        },
+                                        "subtitle": {
+                                            "type": "null"
+                                        },
+                                        "logoUrl": {
+                                            "type": [
+                                                "null",
+                                                "string"
+                                            ]
+                                        }
+                                    },
+                                    "required": [
+                                        "logoUrl",
+                                        "message",
+                                        "subtitle",
+                                        "title"
+                                    ]
+                                },
+                                "regex": {
+                                    "type": [
+                                        "null",
+                                        "string"
+                                    ]
+                                },
+                                "fieldOrder": {
+                                    "type": "integer"
+                                },
+                                "keyboardType": {
+                                    "type": "string"
+                                },
+                                "errorMsg": {
+                                    "type": "string"
+                                },
+                                "mandatory": {
+                                    "type": "boolean"
+                                },
+                                "private": {
+                                    "type": "boolean"
+                                }
+                            },
+                            "required": [
+                                "detailsScreen",
+                                "errorMsg",
+                                "fieldOrder",
+                                "hint",
+                                "id",
+                                "keyboardType",
+                                "label",
+                                "mandatory",
+                                "name",
+                                "private",
+                                "regex"
+                            ]
+                        }
+                    },
+                    "providerBarcodes": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "barcodeId": {
+                                    "type": "integer"
+                                },
+                                "barcodeLength": {
+                                    "type": "integer"
+                                },
+                                "pattern": {
+                                    "type": [
+                                        "null",
+                                        "string"
+                                    ]
+                                },
+                                "customRef": {
+                                    "type": "boolean"
+                                },
+                                "customClientCode": {
+                                    "type": "boolean"
+                                },
+                                "customAmount": {
+                                    "type": "boolean"
+                                }
+                            },
+                            "required": [
+                                "barcodeId",
+                                "barcodeLength",
+                                "customAmount",
+                                "customClientCode",
+                                "customRef",
+                                "pattern"
+                            ]
+                        }
+                    },
+                    "status": {
+                        "type": "string"
+                    },
+                    "hasPassword": {
+                        "type": "boolean"
+                    },
+                    "usernameRegex": {
+                        "type": [
+                            "null",
+                            "string"
+                        ]
+                    },
+                    "usernameLabel": {
+                        "type": [
+                            "null",
+                            "string"
+                        ]
+                    },
+                    "premium": {
+                        "type": "boolean"
+                    },
+                    "maintenance": {
+                        "type": "boolean"
+                    },
+                    "maintenanceMessage": {
+                        "type": [
+                            "null",
+                            "string"
+                        ]
+                    },
+                    "expectedRecovery": {
+                        "type": "integer"
+                    },
+                    "imgUrl": {
+                        "type": [
+                            "null",
+                            "string"
+                        ]
+                    },
+                    "usernameRegexMsg": {
+                        "type": [
+                            "null",
+                            "string"
+                        ]
+                    },
+                    "avgSyncDuration": {
+                        "type": "number"
+                    },
+                    "resetCredentialUrl": {
+                        "type": [
+                            "null",
+                            "string"
+                        ]
+                    },
+                    "registerUrl": {
+                        "type": [
+                            "null",
+                            "string"
+                        ]
+                    }
+                },
+                "required": [
+                    "avgSyncDuration",
+                    "expectedRecovery",
+                    "hasPassword",
+                    "id",
+                    "imgUrl",
+                    "maintenance",
+                    "maintenanceMessage",
+                    "name",
+                    "premium",
+                    "providerBarcodes",
+                    "providerFields",
+                    "providerTypes",
+                    "registerUrl",
+                    "resetCredentialUrl",
+                    "status",
+                    "uri",
+                    "usernameLabel",
+                    "usernameRegex",
+                    "usernameRegexMsg"
+                ]
+            }
+        }
+    }
+}
